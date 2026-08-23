@@ -138,8 +138,8 @@ ul{
     box-shadow: -10px 10px 15px #222;
 }
 #projects div:hover{
-    background-color: #33333340;
-    box-shadow: -15px 15px 20px #888;
+    background-color: #4F1E9480;
+    box-shadow: -15px 15px 20px rgba(79, 30, 148, 1);
 }
 picture{
     display: flex;
