@@ -1,9 +1,25 @@
+@font-face {
+    font-family: "Inter";
+    src: url(Assets/static/Inter-Regular.ttf);
+}
+@font-face {
+    font-family: "Inter_Bold";
+    src: url(Assets/static/Inter-Bold.ttf);
+}
+@font-face {
+    font-family: "Inter_Semi";
+    src: url(Assets/static/Inter-SemiBold.ttf);
+}
+@font-face {
+    font-family: "young";
+    src: url(Assets/young-serif/YoungSerif-Regular.ttf);
+}
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    overflow: scroll;
-    overflow-x: hidden;
+
+
 }
 body{
     background-color: #333;
@@ -22,7 +38,16 @@ body{
     border: 2px solid #FFFFFF40;
     box-shadow: 2px -2px 5px #666;
 }
-
+.shadow{
+    background-color: transparent;
+    width: 100%;
+    height: 80%;
+    position: absolute;
+    margin: auto;
+    border-radius: 80px;
+    top:-200px;
+    box-shadow: 1px 200px 50px #aaaaaa40;
+}
 .menu img{
     width: 20px;
     height: 20px;
@@ -33,6 +58,7 @@ body{
     grid-template-columns: 1fr 7fr 1fr;
     grid-template-rows: 3fr 2fr 1fr 2fr;
     margin: 20px;
+    margin-top: 100px;
 }
 .name{
     grid-column: 1/4;
@@ -42,6 +68,9 @@ body{
     grid-row: 3;
     justify-self: center;
     align-self: center;
+    font-family: "Inter_Bold";
+    font-variant: small-caps;
+    font-weight: bold;
 }
 .job{
     grid-row: 1;
@@ -54,6 +83,10 @@ body{
     color: transparent;
     font-weight: bolder;
     text-shadow: 0 0 7px #FFFFFF60;
+    font-family: "Inter_Bold";
+    font-weight: bolder;
+    padding: 0 2px;
+    width: 99%;
 }
 #skills{
     display: flex;
@@ -65,10 +98,13 @@ body{
     grid-row: 2;
 }
 .skill{
-    background-color: #88888870;
+    background-color: #00000040;
     padding: 10px 3vw;
     border-radius:20px;
+    border:1px solid #555;
     color: white;
+    font-weight: bold;
+    opacity: 60%;
 }
 .skill:hover{
     background-color:#00000070;
@@ -85,6 +121,8 @@ body{
     align-self: center;
     text-decoration: none;
     box-shadow: 0 0 10px #EEEEEE50;
+    font-family: "Inter_Semi";   
+    z-index: 1;
 }
 #jump:hover{
     background-color: #4F1E9480;
@@ -98,17 +136,71 @@ body{
     margin: 70px 20px 0 20px;
     display: flex;
     flex-direction: column;
+    color: #bbb;
+    overflow: visible;
+}
+#about h1{
+    font-size:13px;
+    font-variant: small-caps;
+    text-shadow: 0 0 3px #FFFFFF80;
+    font-family: "Inter_Bold";
+    overflow: visible;
 }
 #about p{
-    text-indent: 20px;
-    margin: 10px 0 0 0 ;
+
+    margin: 20px 0 0 0 ;
+    font-family: "Inter_Semi";
+    font-size: 25px;
+    background-color: rgb(30,30,30);
+    opacity: 50%;
+    padding:20px;
+    border-radius: 30px;
+    box-shadow: -8px 8px 10px black;
+}
+.container{
+    display:flex;
+    flex-direction: row;
+    gap:10px;
+    height: fit-content;
+}
+.dot{
+    width:6px;
+    background-color: white;
+    height:6px;
+    border-radius: 100px;
+    align-self: center;
+    box-shadow: 0 0 5px white;
+    margin-left: 5px;
+    margin-top:2px;
+}
+#intro{
+    margin-bottom: 25px;
 }
 .list{
-    margin: 25px 0 0 0;
+    margin: 0 0 0 0;
+    font-variant: small-caps;
+    font-size: 13px;
+    align-self: center;
+    font-family: "Inter_Bold";
 }
 ul{
-    list-style-position: inside;
+    list-style-type: none;
     margin:10px 0 30px 10px;
+    font-size:1.5rem;
+    font-family: "Inter_Semi";
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap:10px;
+}
+ul li{
+    background-color: #00000040;
+    padding: 10px 3vw;
+    border-radius:20px;
+    border:1px solid #555;
+    color: white;
+    margin: 10px 0 0 0;
+    width: fit-content;
 }
 /*#about img{
     border-radius: 20px;
@@ -123,7 +215,16 @@ ul{
 }
 #projects h1{
     align-self: start;
-    margin: 40px 0 0 20px;
+    margin: 40px 0 0 0;
+    color:#bbb;
+    text-shadow: 0 0 3px #FFFFFF80;
+    font-size: 20px;
+    font-family: "Inter_Bold";
+    text-align: center;
+    width: 100%;
+}
+.links{
+    margin-top: 0;
 }
 #projects div{
     width: 80%;
@@ -137,9 +238,20 @@ ul{
     border: 2px solid #888;
     box-shadow: -10px 10px 15px #222;
 }
+.links{
+    margin-top: 0;
+}
 #projects div:hover{
-    background-color: #4F1E9480;
-    box-shadow: -15px 15px 20px rgba(79, 30, 148, 1);
+    background-color: rgba(120, 30, 148, 0.3);
+    box-shadow: -15px 15px 100px rgba(120, 30, 148, 0.5);
+    /*background-color: #33333340;
+    box-shadow: -15px 15px 100px #888;
+    outline: 100vh solid #22222295;*/
+    outline:100vh solid rgba(120, 30, 148, 0.1);
+    z-index: 1;
+}
+#projects .links{
+    margin-top: 30px;
 }
 picture{
     display: flex;
@@ -156,6 +268,7 @@ picture{
     margin-top: -9vw;
     font-size: clamp(0.7rem,1.3rem,2rem);
     color: #EEEEEE80;
+    font-family: "young";
 }
 .icon{
     max-width: 20px;
