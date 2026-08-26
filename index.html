@@ -9,10 +9,20 @@
         <title>Hesham Aiman's Portfolio</title>
     </head>
 
-    <body>
+    <label for="toggle-box2"><body>
+        
+        <input type="checkbox" id="toggle-box2" class="hiddne-check2">
+
         <div class="shadow"></div>
+        
         <div class="menu">
-            <img src="CSS/Images/menu.png">
+            <label for="toggle-box"><a href="nowhere"><a><img src="CSS/Images/menu.png"></a></label>
+            <input type="checkbox" id="toggle-box" class="hiddne-check">
+            <div class="dropdown">
+                <a href="#about"><p class="dropdown-about dropdown-text">about</p></a>
+                <a href="#projects"><p class="dropdown-text">projects</p></a>
+                <a href="#contact"><p class="dropdown-text dropdown-contact">contact</p></a>
+            </div>
         </div>
         <section id="name">
             <div class="name">
@@ -101,11 +111,20 @@
                     <img src="CSS/Images/QR CodePC.png">
                 </picture>
             </div>
-            <p class="caption">QR-Code</p>
+            <p class="caption qr-text">QR-Code</p>
         </section>
         
-        <footer>
-            
+        <footer id="contact">
+            <p class="copyright">&copy; copyright</p>
+            <div class="social">
+                <a href="mailto:heshamaiman45@gmail.com" target="_blank" alt="gmail"><img src="CSS/Images/gmail.png" class="gmail"></a>
+                <a href="https://github.com/DUSO-Aishe/Perosnal-Portfolio/actions/runs/32923973170" target="_blank" alt="github"><img src="CSS/Images/github(1).png"></a>
+                <a href="https://www.linkedin.com/feed/" target="_blank" alt="linkedin"><img src="CSS/Images/linkedin.png"></a>
+            </div>
+            <div class="contact">
+            <p class="word">contact: +20 1020624455</p>
+            </div>
         </footer>
     </body>
+    </label>
 </html>
